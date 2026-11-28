@@ -6,7 +6,6 @@ A portfolio of C++ and Python implementations, financial research notebooks, pro
 
 | Project | Focus | Explore |
 | --- | --- | --- |
-| **C++ PDE option pricing** | Finite differences, Black–Scholes and matrix operations | [Project overview](Quant%20Finance/Pricers/PDE%20pricer%20C%2B%2B/README.md) |
 | **Monte Carlo derivatives pricing** | European and Bermudan options, least-squares exercise and variance reduction | [Project overview](Quant%20Finance/Pricers/Pricing_Berm_MC/README.md) |
 | **Cryptocurrency trading research** | Order-book signals, volume-weighted moving averages, sentiment and backtesting | [Project overview](Quant%20Finance/Trading_Algo_VWMA/README.md) |
 | **Electricity futures price prediction** | Data preparation, feature engineering and regression | [Research overview](Quant%20Finance/README.md#electricity-futures-price-prediction) |
