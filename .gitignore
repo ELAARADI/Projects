@@ -1,0 +1,19 @@
+# Local IDE and Python artifacts
+.idea/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+
+# Local C++ build and debugging artifacts
+build/
+cmake-build-*/
+*.o
+*.obj
+*.dSYM/
+*.dSYM.zip
+/Quant Finance/Pricers/PDE pricer C++/pde_example
+/Quant Finance/Pricers/PDE pricer C++/blackscholes
+/Quant Finance/Pricers/PDE pricer C++/main
+/Quant Finance/Pricers/PDE pricer C++/matrix
+/Quant Finance/Pricers/PDE pricer C++/pricer
